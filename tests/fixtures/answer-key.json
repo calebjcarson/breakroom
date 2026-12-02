@@ -1,0 +1,162 @@
+{
+  "BRK-0001": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0002": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0003": {
+    "cause": "duplicate",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0004": {
+    "cause": "duplicate",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0005": {
+    "cause": "fx-rounding",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0006": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0007": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0008": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0009": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0010": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0011": {
+    "cause": "duplicate",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0012": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0013": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0014": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0015": {
+    "cause": "fx-rounding",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0016": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0017": {
+    "cause": "duplicate",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0018": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0019": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0020": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0021": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0022": {
+    "cause": "timing",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0023": {
+    "cause": "timing",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0024": {
+    "cause": "timing",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0025": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0026": {
+    "cause": "duplicate",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0027": {
+    "cause": "fx-rounding",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0028": {
+    "cause": "timing",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0029": {
+    "cause": "duplicate",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0030": {
+    "cause": "timing",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0031": {
+    "cause": "timing",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0032": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0033": {
+    "cause": "fx-rounding",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0034": {
+    "cause": "reference-data",
+    "ownerTeam": "Reference Data"
+  },
+  "BRK-0035": {
+    "cause": "timing",
+    "ownerTeam": "Loan Ops"
+  },
+  "BRK-0036": {
+    "cause": "duplicate",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0037": {
+    "cause": "timing",
+    "ownerTeam": "Treasury Ops"
+  },
+  "BRK-0038": {
+    "cause": "timing",
+    "ownerTeam": "Payments Ops"
+  },
+  "BRK-0039": {
+    "cause": "missing-entry",
+    "ownerTeam": "GL Control"
+  },
+  "BRK-0040": {
+    "cause": "amount-mismatch",
+    "ownerTeam": "Loan Ops"
+  }
+}

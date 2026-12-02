@@ -1,0 +1,18 @@
+{
+  "name": "breakroom",
+  "version": "3.15.0",
+  "description": "Break Room: a Forge app and Rovo agent that triages aged reconciliation breaks in Jira. The AI proposes a cause; code decides the owner and who may close. Fake demo data only.",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --experimental-test-module-mocks --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "@forge/api": "^8.5.0",
+    "@forge/bridge": "^7.3.0",
+    "@forge/kvs": "^2.1.2",
+    "@forge/react": "^12.5.0",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  }
+}
