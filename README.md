@@ -1,5 +1,13 @@
 # Break Room: reconciliation break triage for Jira
 
+[![Watch the demo](https://i.ytimg.com/vi/DNfiG1-34kE/hqdefault.jpg)](https://www.youtube.com/watch?v=DNfiG1-34kE)
+
+**An AI agent that triages finance exceptions in Jira, and can't close a risky one without a second person.**
+
+[Watch the demo](https://www.youtube.com/watch?v=DNfiG1-34kE) | [Devpost entry](https://devpost.com/software/break-room-h4dr2b) | [The rule in code](src/lib/break.js) (`closeDecision`, `approveDecision`) | [Tests](tests)
+
+Solo project by Caleb Carson for Atlassian Codegeist 2026, built with Claude Code. I decided what the app does and set its rules, and I checked the main flows on a live Jira site. All data is fictional.
+
 Break Room is a Forge app for Jira that tracks aged reconciliation breaks: two records that should match but don't. A Rovo agent triages them, and a person keeps the risky calls.
 Each break is a Jira issue. A Rovo agent proposes a cause for each untriaged break and cites a similar closed break when it finds one. The app, not the agent, sets the owner team from a playbook, and nothing is written until a person says apply.
 The agent can triage and close ordinary breaks. It cannot close a risky one: that needs a second person.
